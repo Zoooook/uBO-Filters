@@ -483,7 +483,7 @@ twitch.tv##div.hgGjHP:has(> div > div > div > div > div > div > div > p > span >
 twitch.tv##div:has(> div > p:has-text(/^Active Campaigns$/))
 
 # sidebar fucking AI summaries - 2026-12-01
-twitch.tv##div.online-side-nav-channel-tooltip__body--summary > strong + div:has(> div > div > p[title^="AI Summary"])
+twitch.tv##div.online-side-nav-channel-tooltip__body--summary > strong ~ div:has(> div > div > p[title^="AI Summary"])
 
 
 
