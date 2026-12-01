@@ -482,6 +482,9 @@ twitch.tv##div.hgGjHP:has(> div > div > div > div > div > div > div > p > span >
 # badge spam - 2026-11-20
 twitch.tv##div:has(> div > p:has-text(/^Active Campaigns$/))
 
+# sidebar fucking AI summaries - 2026-12-01
+twitch.tv##div.online-side-nav-channel-tooltip__body--summary > strong + div
+
 
 
 # gemini nagger - 2026-07-29
